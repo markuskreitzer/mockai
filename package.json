@@ -21,10 +21,5 @@
     "jest": "^30.5.2",
     "nodemon": "^3.1.14",
     "supertest": "^7.3.1"
-  },
-  "pnpm": {
-    "overrides": {
-      "cross-spawn@7": "7.1.1"
-    }
   }
 }
